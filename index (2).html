@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="මුදුනේගම මහා විද්‍යාලයේ නිල වෙබ් අඩවිය">
+  <title>මුදුනේගම මහා විද්‍යාලය | නිල වෙබ් අඩවිය</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#092b55;--blue:#124b85;--gold:#d6aa43;--pale:#f3f7fc;--ink:#172b43;--muted:#62748a;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:"Noto Sans Sinhala","Abhaya Libre",sans-serif;color:var(--ink);line-height:1.75;background:#fff}
+    a{color:inherit;text-decoration:none}.topbar{background:var(--navy);color:#eaf2fb;font-size:13px;padding:7px 5%}.topbar .inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{background:#fff;position:sticky;top:0;z-index:20;box-shadow:0 5px 22px #0b2c5010}.head{max-width:1180px;margin:auto;padding:13px 5%;display:flex;align-items:center;gap:14px}
+    .logo{width:64px;height:64px;border-radius:50%;background:linear-gradient(145deg,#fff,#e8f0f8);border:2px solid var(--gold);display:grid;place-items:center;color:var(--navy);font-size:28px;flex:none}
+    .brand{flex:1}.brand h1{font-size:clamp(17px,2.2vw,25px);line-height:1.35;margin:0;color:var(--navy);font-weight:800}.brand p{margin:3px 0 0;color:#7a8796;font-size:12px}
+    nav{display:flex;align-items:center;gap:18px;font-size:13px;font-weight:600;color:#344d69}nav a:hover{color:#b18424}.menu{display:none;border:0;background:var(--pale);color:var(--navy);font-size:23px;padding:5px 12px;border-radius:8px}
+    .hero{min-height:530px;display:flex;align-items:center;position:relative;color:white;background:linear-gradient(90deg,rgba(5,31,61,.91),rgba(7,39,73,.68) 53%,rgba(7,39,73,.2)),url('https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=2000&q=85') center/cover}
+    .hero:after{content:"";position:absolute;bottom:0;left:0;right:0;height:7px;background:linear-gradient(90deg,var(--gold),#f1d58b,var(--gold))}
+    .hero-inner{width:min(1180px,90%);margin:auto;padding:75px 0;position:relative;z-index:1}.eyebrow{color:#f4d98d;font-size:14px;font-weight:700;letter-spacing:.3px}.hero h2{font-size:clamp(30px,5vw,54px);line-height:1.45;max-width:720px;margin:14px 0}.hero p{max-width:650px;color:#e1eaf4;font-size:15px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.btn{padding:11px 20px;border-radius:7px;font-weight:700;font-size:13px;display:inline-block}.primary{background:var(--gold);color:#172b43}.outline{border:1px solid #ffffffa8;color:#fff}
+    section{padding:70px 5%}.wrap{max-width:1180px;margin:auto}.section-head{text-align:center;margin-bottom:35px}.section-head small{color:#ad8126;font-weight:800}.section-head h2{color:var(--navy);font-size:clamp(24px,3vw,32px);margin:5px 0}.section-head p{color:var(--muted);margin:0;font-size:14px}
+    .intro{display:grid;grid-template-columns:1.05fr .95fr;gap:45px;align-items:center}.intro img{width:100%;height:340px;object-fit:cover;border-radius:14px;box-shadow:18px 18px 0 #e8eff7}.intro h2{font-size:27px;color:var(--navy);margin:0 0 12px}.intro p{color:var(--muted);font-size:14px}.read{display:inline-block;margin-top:10px;color:#a4771d;font-weight:700}
+    .pale{background:var(--pale)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{display:block;color:inherit;text-decoration:none;background:white;transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #0d315018}.card{background:white;border:1px solid #e5ebf2;border-radius:12px;padding:24px;box-shadow:0 8px 24px #0d31500a}.card .symbol{width:48px;height:48px;border-radius:12px;background:#edf3fa;color:var(--blue);display:grid;place-items:center;font-size:24px;margin-bottom:12px}.card h3{color:var(--navy);font-size:17px;margin:5px 0}.card p{font-size:13px;color:var(--muted);margin:0}
+    .notice{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.notice article{background:#fff;border-left:4px solid var(--gold);padding:19px;border-radius:8px;box-shadow:0 5px 20px #0b2c5009}.notice time{font-size:11px;color:#a4771d;font-weight:700}.notice h3{font-size:15px;color:var(--navy);margin:7px 0}.notice p{font-size:12px;color:var(--muted);margin:0}
+    .gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:170px 170px;gap:13px}.gallery img{width:100%;height:100%;object-fit:cover;border-radius:10px}.gallery img:first-child{grid-row:span 2}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact-box{background:var(--navy);color:#fff;border-radius:13px;padding:28px}.contact-box h3{color:#f1d58b;margin-top:0}.contact-box p{font-size:13px;color:#e0e9f3}.contact-form{display:grid;gap:10px}.contact-form input,.contact-form textarea{width:100%;padding:12px;border:1px solid #dbe3ed;border-radius:7px;font:inherit;font-size:13px}.contact-form button{border:0;cursor:pointer}
+    footer{background:#061e3a;color:#d7e2ef;padding:30px 5%;text-align:center;font-size:12px}footer strong{color:#f0d187}
+    @media(max-width:850px){nav{display:none;position:absolute;top:89px;left:0;right:0;background:#fff;padding:16px 5%;box-shadow:0 12px 18px #0b2c5015;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.intro{grid-template-columns:1fr}.intro img{height:280px}.cards,.notice{grid-template-columns:1fr 1fr}.contact{grid-template-columns:1fr}}
+    @media(max-width:560px){.topbar .inner{justify-content:center;text-align:center}.head{padding:10px 4%;gap:10px}.logo{width:51px;height:51px;font-size:23px}.brand p{font-size:10px}.hero{min-height:490px}.hero-inner{padding:55px 0}.hero p{font-size:13px}.cards,.notice{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:145px 145px 145px}.gallery img:first-child{grid-row:auto;grid-column:span 2}section{padding:52px 5%}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="inner"><span>අධ්‍යාපනයෙන් හෙට ලොව ජයගනිමු</span><span>මුදුනේගම මහා විද්‍යාලය</span></div></div>
+  <header>
+    <div class="head">
+      <div class="logo" aria-label="පාසල් ලාංඡනය">🎓</div>
+      <div class="brand"><h1>මුදුනේගම මහා විද්‍යාලය</h1><p>නිල වෙබ් අඩවිය · ශ්‍රී ලංකාව</p></div>
+      <button class="menu" aria-label="මෙනුව විවෘත කරන්න" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+      <nav>
+        <a href="#home">මුල් පිටුව</a><a href="#about">අපේ පාසල</a><a href="#services">අංශ</a><a href="#news">පුවත්</a><a href="#gallery">ඡායාරූප</a><a href="#contact">සම්බන්ධ වන්න</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home"><div class="hero-inner">
+      <div class="eyebrow">දැනුම · විනය · නායකත්වය</div>
+      <h2>දරුවන්ගේ අනාගතය<br>ආලෝකමත් කරන අපේ පාසල</h2>
+      <p>දැනුමෙන්, ගුණයෙන් සහ හැකියාවෙන් පිරිපුන් අනාගත පරපුරක් බිහිකිරීම අපගේ අරමුණයි. අපගේ පාසලේ තොරතුරු සහ නවතම පුවත් වෙත ඔබ සාදරයෙන් පිළිගනිමු.</p>
+      <div class="actions"><a class="btn primary" href="#about">අපේ පාසල ගැන</a><a class="btn outline" href="#news">නවතම පුවත්</a></div>
+    </div></section>
+    <section id="about"><div class="wrap intro">
+      <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1100&q=85" alt="පාසල් ගොඩනැගිල්ලක්">
+      <div><small style="color:#ad8126;font-weight:800">අපගේ හැඳින්වීම</small><h2>අපේ පාසලට සාදරයෙන් පිළිගනිමු</h2>
+        <p>මුදුනේගම මහා විද්‍යාලය යනු දරුවන්ගේ අධ්‍යාපනික, සමාජීය සහ නිර්මාණශීලී හැකියාවන් වර්ධනය කිරීමට කැපවූ පාසලකි.</p>
+        <p>ගුරුභවතුන්ගේ මඟපෙන්වීම සහ දෙමාපියන්ගේ සහයෝගය සමඟ දරුවන්ට යහපත් අනාගතයක් ගොඩනැගීමට අපි කැපවී සිටිමු.</p>
+        <a class="read" href="#contact">තවත් තොරතුරු →</a>
+      </div>
+    </div></section>
+    <section class="pale" id="services"><div class="wrap"><div class="section-head"><small>අපගේ පාසල</small><h2>අධ්‍යාපනික හා විෂය සමගාමී අංශ</h2><p>දරුවන්ගේ දක්ෂතා සහ හැකියාවන් වර්ධනය කරන අවස්ථා</p></div>
+      <div class="cards">
+        <a class="card" href="education.html" aria-label="අධ්‍යාපන කටයුතු පිටුවට යන්න"><div class="symbol">📚</div><h3>අධ්‍යාපන කටයුතු</h3><p>ගුණාත්මක ඉගැන්වීම් සහ ඉගෙනුම් ක්‍රියාවලිය තුළින් දැනුම වර්ධනය කිරීම.</p><span class="read">විස්තර බලන්න →</span></a>
+        <div class="card"><div class="symbol">🏆</div><h3>ක්‍රීඩා කටයුතු</h3><p>ශාරීරික සෞඛ්‍යය, කණ්ඩායම් හැඟීම සහ ක්‍රීඩා කුසලතා දියුණු කිරීම.</p></div>
+        <div class="card"><div class="symbol">🎨</div><h3>කලා හා සංස්කෘතික කටයුතු</h3><p>නිර්මාණශීලීත්වය, සෞන්දර්යය සහ සංස්කෘතික වටිනාකම් පෝෂණය කිරීම.</p></div>
+      </div></div></section>
+    <section id="news"><div class="wrap"><div class="section-head"><small>දැනුවත් වන්න</small><h2>පාසල් පුවත් සහ නිවේදන</h2><p>පාසලේ නවතම තොරතුරු මෙතැනින් දැනගන්න</p></div>
+      <div class="notice">
+        <article><time>නිවේදනය</time><h3>පාසල් නිවේදන</h3><p>නවතම පාසල් නිවේදන මෙහි පළ කරනු ලැබේ.</p></article>
+        <article><time>අධ්‍යාපනික</time><h3>අධ්‍යාපනික වැඩසටහන්</h3><p>පාසලේ ඉදිරි අධ්‍යාපනික වැඩසටහන් පිළිබඳ තොරතුරු.</p></article>
+        <article><time>විශේෂ පුවත්</time><h3>ජයග්‍රහණ සහ විශේෂ අවස්ථා</h3><p>සිසු දරුවන්ගේ ජයග්‍රහණ සහ පාසලේ විශේෂ සිදුවීම්.</p></article>
+      </div></div></section>
+    <section class="pale" id="gallery"><div class="wrap"><div class="section-head"><small>මතක සටහන්</small><h2>අපේ පාසලේ ඡායාරූප</h2><p>පාසල් ජීවිතයේ සුන්දර අවස්ථා</p></div>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1000&q=85" alt="පාසල් පරිසරය">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=85" alt="පන්ති කාමරයක සිසුන්">
+        <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=700&q=85" alt="සිසුන්ගේ ක්‍රියාකාරකම">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=85" alt="පාසල් උත්සවයක්">
+        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=700&q=85" alt="ඉගෙනුම් කටයුතු">
+      </div></div></section>
+    <section id="contact"><div class="wrap"><div class="section-head"><small>අප හා සම්බන්ධ වන්න</small><h2>සම්බන්ධතා තොරතුරු</h2><p>ඔබගේ අදහස් සහ විමසීම් අප වෙත යොමු කරන්න</p></div>
+      <div class="contact">
+        <div class="contact-box"><h3>මුදුනේගම මහා විද්‍යාලය</h3><p>📍 ලිපිනය: මුදුනේගම, ශ්‍රී ලංකාව</p><p>☎ දුරකථන: BUSL/EXD/2024/1910</p><p>✉ විද්‍යුත් තැපෑල: (පාසලේ විද්‍යුත් තැපෑල ඇතුළත් කරන්න)</p><p>නිවැරදි සම්බන්ධතා තොරතුරු පාසලෙන් තහවුරු කර මෙහි යාවත්කාලීන කරන්න.</p></div>
+        <form class="contact-form" onsubmit="event.preventDefault();alert('මෙම ආදර්ශ පෝරමය පමණි. පණිවිඩ යැවීමට පෝරම සේවාවක් සම්බන්ධ කළ යුතුය.');"><input aria-label="නම" placeholder="ඔබගේ නම"><input type="email" aria-label="විද්‍යුත් තැපෑල" placeholder="විද්‍යුත් තැපෑල"><textarea rows="4" aria-label="පණිවිඩය" placeholder="ඔබගේ පණිවිඩය"></textarea><button class="btn primary" type="submit">පණිවිඩය යොමු කරන්න</button></form>
+      </div></div></section>
+  </main>
+  <footer><strong>මුදුනේගම මහා විද්‍යාලය</strong><br>© 2026 සියලුම හිමිකම් ඇවිරිණි. · නිල වෙබ් අඩවිය</footer>
+</body>
+</html>
